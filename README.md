@@ -76,7 +76,7 @@ Glassmorphic Chrome/Edge dashboard with real-time power & CPU analytics.
 ### 🧩 DSA Grind
 
 <p align="left">
-  <img src="https://img.shields.io/badge/LeetCode-190%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/LeetCode-250%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
   <img src="https://img.shields.io/badge/50_Days_Badge-2025-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/50_Days_Badge-2026-blue?style=flat-square" />
 </p>
